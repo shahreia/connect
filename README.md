@@ -1,4 +1,4 @@
-# Connect — Color Connection Puzzle Game
+# Connect Color Connection Puzzle Game
 
 **Connect** is a responsive browser-based color-link puzzle game built with **HTML5, CSS3, and vanilla JavaScript**, created for a university lab project. It is inspired by the gameplay shown in the project's reference video: connect matching colored dots on a grid without crossing lines, and fill every playable cell.
 
